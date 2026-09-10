@@ -27,9 +27,9 @@ redirect_from:
     single-cell RNA-seq, DNA methylation, and proteomics.
   </p>
 <p class="funding-note">
-    Current funding: <strong>R01AG080590</strong> · Statistical methods for population-level
-    cell-type-specific analyses of tissue omics data for Alzheimer's disease; and
-    <strong>R21AG087057</strong> · Heterogeneous genetic effects and mediation in Alzheimer's disease.
+    Current funding: <strong>R01AG099232</strong> · Statistical methods for spatial proteogenomics data in Alzheimer’s disease; 
+  <strong>R01AG080590</strong> · Statistical methods for population-level cell-type-specific analyses of tissue omics data for Alzheimer's disease; 
+<strong>R21AG087057</strong> · Heterogeneous genetic effects and mediation in Alzheimer's disease.
   </p>
 </div>
 Research themes
