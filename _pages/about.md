@@ -45,7 +45,7 @@ redirect_from:
     <div class="cta-eyebrow">Prospective students</div>
     <h3>PhD &amp; Postdoc applicants</h3>
     <p>
-      I am actively recruiting PhD students and postdocs in Biostatistics and welcome
+      I am actively recruiting PhD students and postdocs and welcome
       inquiries from motivated students interested in research assistantships.
       If you enjoy statistical methodology, programming (R/Python), and working on biological data,
       we would love to hear from you.
