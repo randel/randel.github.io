@@ -32,7 +32,6 @@ redirect_from:
         <img src="{{ spinfer_fig.path | relative_url }}" width="2400" height="1414" loading="lazy"
              alt="Overview of SPInfer: expert-annotated immunofluorescence images of human prefrontal cortex, benchmarking and fine-tuning of Cellpose-SAM, and downstream analyses of cell fractions, Alzheimer's disease pathology, cell typing, and cell morphology.">
       </a>
-      <figcaption>Overview of SPInfer, reproduced from Fig. 1 of the preprint below (CC BY 4.0).</figcaption>
     </figure>
     {% else %}
     <p class="fig-pending">
@@ -46,9 +45,8 @@ redirect_from:
       their locations. We develop methods to identify individual cells in large image collections,
       map how cells are arranged and interact with their neighbors, and compare these patterns
       between people with Alzheimer's disease and controls. Our SPInfer workflow fine-tunes a
-      segmentation foundation model with expert annotations of human prefrontal cortex. It more
-      than doubled cell segmentation accuracy and linked higher fractions of OLIG2-positive cells
-      to greater tangle and plaque burden.
+      segmentation foundation model with expert annotations of human prefrontal cortex and more
+      than doubled cell segmentation accuracy.
     </p>
 
     <ul class="pub-list">
@@ -89,13 +87,6 @@ redirect_from:
           BLEND: probabilistic cellular deconvolution with individualized single-cell reference integration.
           <cite>Genome Biology</cite>. 2025;26(1):328.
           <span class="m-links"><a href="https://doi.org/10.1186/s13059-025-03765-6">doi:10.1186/s13059-025-03765-6</a></span></span>
-      </li>
-      <li>
-        <span class="m-name">EMixed</span>
-        <span class="m-cite"><u>Cai M</u>, <u>Zhao K</u>, <u>Huang P</u>, Celed&oacute;n JC, McKennan C, Chen W, <strong>Wang J</strong>*.
-          EMixed: probabilistic multi-omics cellular deconvolution of bulk omics data.
-          <cite>Journal of Data Science</cite>. 2025;23(4):592-606.
-          <span class="m-links"><a href="https://doi.org/10.6339/25-JDS1170">doi:10.6339/25-JDS1170</a></span></span>
       </li>
       <li>
         <span class="m-name">HiDecon</span>
