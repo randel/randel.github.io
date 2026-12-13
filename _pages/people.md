@@ -14,7 +14,7 @@ redirect_from:
        alt="Group photo of nine people standing together in a living room.">
 </figure>
 
-**Motivated students/applicants, please email me at jbwang at pitt.edu.**
+**Motivated postdoc/PhD applicants, please email me at jbwang at pitt.edu.**
 
 # Ph.D. students
 
@@ -25,6 +25,8 @@ redirect_from:
     - MS in Biostatistics, University of Michigan
 - Liang You
     - BS in Statistics, Xiamen University
+- Congyu Hang
+    - MS in Biostatistics, University of Washington
 
 # Alumni
 - Manqi Cai, PhD: FDA, C3.AI
