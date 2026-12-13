@@ -9,6 +9,11 @@ redirect_from:
 
 {% include feature_row %}
 
+<figure class="people-photo">
+  <img src="{{ '/images/people/group-photo.jpg' | relative_url }}" width="1600" height="900"
+       alt="Group photo of nine people standing together in a living room.">
+</figure>
+
 **Motivated students/applicants, please email me at jbwang at pitt.edu.**
 
 # Ph.D. students
