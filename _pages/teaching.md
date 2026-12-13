@@ -14,6 +14,7 @@ author_profile: true
 ## Instructor
 * BIOST 2154: Statistical Methods for Omics Data; Fall 2024, Fall 2025
 * BIOST 2068: Introduction to Causal Inference; Fall 2021, Fall 2022, Fall 2023
+* BIOST 2179: Biostatistics Consulting Practicum; Spring 2027
 
 ## Guest Lecturer
 * BIOST 2069: Statistical Methods for Omics Data
