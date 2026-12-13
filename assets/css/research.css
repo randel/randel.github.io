@@ -1,0 +1,185 @@
+/* Research by grant, used on the Publications page.
+   Loaded after home.css and uses its color variables, with fallbacks.
+   Every rule is scoped under .research so it does not affect other pages. */
+
+.research .grant {
+  --grant-color: var(--navy, #2e4858);
+  margin: 0 0 3.6em;
+}
+.research .grant-deconv { --grant-color: var(--olive, #5a6b4a); }
+.research .grant-mediation { --grant-color: var(--accent, #7a2e1f); }
+
+/* Grant number and title. The title is an h2, so undo the rule and spacing home.css gives h2. */
+.research .grant-id {
+  font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+  font-size: 0.85em;
+  font-weight: 600;
+  font-variant-numeric: lining-nums tabular-nums;
+  letter-spacing: 0.04em;
+  color: var(--grant-color);
+  margin: 0 0 0.2em;
+}
+.research .grant-title {
+  font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+  font-size: 1.22em;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: 0;
+  color: var(--ink, #1f1d1a);
+  margin: 0 0 0.9em;
+  padding: 0;
+  border: 0;
+  max-width: 34em;
+}
+
+/* Figure plate. The theme styles <figure> as a flex row, so reset it to a block. */
+.research .grant-figure {
+  display: block;
+  margin: 0 0 1.1em;
+  background: #fff;
+  border: 1px solid var(--rule, #d9d1c2);
+  border-top: 3px solid var(--grant-color);
+  border-radius: 2px;
+  padding: 1em 1.1em;
+}
+.research figure.grant-figure > a {
+  display: block;
+  border: 0;
+}
+.research .grant-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border-radius: 0;
+}
+.research .fig-compact img {
+  max-width: 34em;
+}
+.research .grant-figure figcaption {
+  font-family: Georgia, serif;
+  font-size: 0.8em;
+  font-style: italic;
+  line-height: 1.45;
+  color: var(--ink-soft, #4a463f);
+  margin: 0.9em 0 0;
+}
+
+/* Shown only until the SPInfer figure file is added to images/research/ */
+.research .fig-pending {
+  font-family: Georgia, serif;
+  font-size: 0.92em;
+  font-style: italic;
+  color: var(--ink-soft, #4a463f);
+  margin: 0 0 1.1em;
+  padding-left: 0.9em;
+  border-left: 3px solid var(--grant-color);
+}
+.research .fig-pending a {
+  color: var(--accent, #7a2e1f);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(122, 46, 31, 0.3);
+}
+
+/* Plain-language summary */
+.research .grant-summary {
+  font-family: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
+  font-size: 1em;
+  line-height: 1.65;
+  color: var(--ink-soft, #4a463f);
+  max-width: 42em;
+  margin: 0 0 1.1em;
+}
+
+/* Subgroup headings inside a grant */
+.research .method-group {
+  font-family: Georgia, serif;
+  font-size: 0.95em;
+  font-weight: 600;
+  font-style: italic;
+  color: var(--ink, #1f1d1a);
+  margin: 1.3em 0 0.35em;
+}
+
+/* Paper list: method name, then the full citation with DOI and code links */
+.research .pub-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--rule, #d9d1c2);
+}
+.research .pub-list li {
+  display: grid;
+  grid-template-columns: 6.5em minmax(0, 1fr);
+  gap: 0.2em 1em;
+  align-items: baseline;
+  margin: 0;
+  padding: 0.7em 0;
+  border-bottom: 1px solid var(--rule, #d9d1c2);
+  font-family: Georgia, serif;
+  font-size: 0.92em;
+  line-height: 1.55;
+}
+.research .m-name {
+  font-weight: 700;
+  color: var(--ink, #1f1d1a);
+}
+.research .m-cite {
+  color: var(--ink-soft, #4a463f);
+  overflow-wrap: break-word;
+}
+.research .m-cite strong {
+  color: var(--ink, #1f1d1a);
+}
+.research .m-cite cite {
+  font-style: italic;
+}
+.research .m-links {
+  margin-left: 0.3em;
+}
+.research .m-links a {
+  color: var(--accent, #7a2e1f);
+  text-decoration: none;
+  white-space: nowrap;
+  border-bottom: 1px solid rgba(122, 46, 31, 0.3);
+}
+.research .m-links a + a {
+  margin-left: 0.8em;
+}
+.research .m-links a:hover {
+  border-bottom-color: var(--accent, #7a2e1f);
+}
+.research .m-note {
+  display: block;
+  margin-top: 0.2em;
+  font-size: 0.95em;
+  font-style: italic;
+}
+
+/* Visible keyboard focus */
+.research a:focus-visible {
+  outline: 2px solid var(--grant-color, #2e4858);
+  outline-offset: 2px;
+}
+
+/* Small screens: wide figures scroll sideways instead of shrinking to unreadable text */
+@media (max-width: 640px) {
+  .research .grant-figure {
+    padding: 0.8em;
+  }
+  .research .fig-wide .fig-scroll {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .research .fig-wide img {
+    width: 680px;
+    max-width: none;
+  }
+  .research .pub-list li {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.15em;
+  }
+  .research .m-links {
+    margin-left: 0;
+  }
+}
